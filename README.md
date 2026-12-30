@@ -5,7 +5,7 @@ Health360 analyses 5,000 patient records to study heart disease, diabetes and st
 ## Live Links
 
 - [Tableau Public Story](https://public.tableau.com/app/profile/abhishek.sharma3540/viz/Health360_17986025341780/Health360Story)
-- [Demo Video](demo.mp4)
+- [Demo Video](https://drive.google.com/file/d/1dbVHO8H8ys5hj7tt5YTppGLMtImdAGP7/view?usp=sharing)
 - [Project Documentation](Health360%20Project%20Documentation.pdf)
 
 ## Tools Used
