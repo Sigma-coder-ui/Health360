@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Health360 - Healthcare Risk and Disease Analytics</title>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { margin: 0; font-family: Arial, sans-serif; background: #f4f7fb; color: #1f2933; }
+    nav { position: sticky; top: 0; background: #0f4c81; padding: 14px; text-align: center; z-index: 1; }
+    nav a { color: #fff; margin: 0 12px; text-decoration: none; font-weight: bold; }
+    section { padding: 40px 16px; text-align: center; scroll-margin-top: 50px; }
+    .viz { overflow-x: auto; }
+    iframe { border: 0; background: #fff; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#dashboard">Dashboard</a>
+    <a href="#story">Story</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+
+  <section id="home">
+    <h1>Health360</h1>
+    <p>Comprehensive Healthcare Risk and Disease Analytics</p>
+  </section>
+
+  <section id="about">
+    <h2>About</h2>
+    <p>This project analyses 5,000 patient records to study heart disease, diabetes and stroke
+    across age, BMI, lifestyle and clinical factors using Tableau.</p>
+  </section>
+
+  <section id="dashboard">
+    <h2>Health Overview</h2>
+    <div class="viz">
+      <iframe width="1200" height="1430" title="Health Overview dashboard"
+        src="https://public.tableau.com/views/Health360_17986025341780/HealthOverview?:embed=true&:showVizHome=no"></iframe>
+    </div>
+    <h2>Lifestyle &amp; Clinical</h2>
+    <div class="viz">
+      <iframe width="1200" height="930" title="Lifestyle and Clinical dashboard"
+        src="https://public.tableau.com/views/Health360_17986025341780/LifestyleClinical?:embed=true&:showVizHome=no"></iframe>
+    </div>
+  </section>
+
+  <section id="story">
+    <h2>Story</h2>
+    <div class="viz">
+      <iframe width="1220" height="1580" title="Health360 story"
+        src="https://public.tableau.com/views/Health360_17986025341780/Health360Story?:embed=true&:showVizHome=no"></iframe>
+    </div>
+  </section>
+
+  <section id="faq">
+    <h2>FAQ</h2>
+    <p><b>Which tool is used?</b><br>Tableau Public for charts and Flask for the website.</p>
+    <p><b>How many records are analysed?</b><br>5,000 patient records.</p>
+    <p><b>Can the results be used for medical advice?</b><br>No. The data appears to be synthetic and is for learning only.</p>
+  </section>
+</body>
+</html>
